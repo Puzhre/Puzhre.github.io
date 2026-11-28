@@ -51,11 +51,11 @@ breaklinks}
 % Tighter layout so the CV fits on one page.
 \geometry{left=0.62in,right=0.62in,top=0.40in,bottom=0.30in}
 \renewcommand{\UseTitleFont}{\UseHeadingFont\fontsize{20pt}{22pt}\selectfont\bfseries}
-\renewcommand{\BigGap}{\par\vspace{0.6mm}\par}
-\renewcommand{\Gap}{\par\vspace{0.15mm}\par}
+\renewcommand{\BigGap}{\par\vspace{1.5mm}\par}
+\renewcommand{\Gap}{\par\vspace{0.72mm}\par}
 \renewenvironment{Body}
 {%
-\par\vspace{0.25\baselineskip}%
+\par\vspace{0.65\baselineskip}%
 \begin{list}
 {}
 {\setlength\leftmargin{1.15in}%
@@ -67,7 +67,7 @@ breaklinks}
 \setlength\parskip{0in}%
 \setlength\topsep{0in}%
 \setlength\parsep{0in}%
-\setlength\itemsep{0.22\baselineskip}%
+\setlength\itemsep{0.37\baselineskip}%
 \setlength\partopsep{0in}%
 }%
 }
@@ -1003,6 +1003,7 @@ Change the date format option passed to the document class to adjust how dates a
 % CV NOTE %
 %%%%%%%%%%%
 
+\enlargethispage{8pt}
 \BigGap
 \UseNoteFont%
 \null\hfill%
