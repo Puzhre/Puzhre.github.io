@@ -24,7 +24,7 @@ repository               : "Puzhre/Puzhre.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.jpg"
+  avatar           : "profile.jpg?v=20261128"
   name             : "Haoren Zheng"
   pronouns         : # example: "she/her"  
   # bio              : "Short biography for the left-hand sidebar"
