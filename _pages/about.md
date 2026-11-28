@@ -95,7 +95,7 @@ My research interests lie at the intersection of artificial intelligence and sci
   </div>
   <div style="flex: 1; line-height: 1.5; font-size: 0.9em;">
     <strong style="font-size: 0.95em; display: block; margin-bottom: 0.4em;">Blind unmixing using dispersion model-based autoencoder to address spectral variability</strong>
-    <div style="margin-bottom: 0.4em; color: #555;"><strong>Haoren Zheng</strong>, Zulong Li, Chenyu Sun, Hanqiu Zhang, <a href="https://teacher.njust.edu.cn/lxy/lhy/list.htm">Hongyi Liu</a>, Zhihui Wei</div>
+    <div style="margin-bottom: 0.4em; color: #555;"><strong>Haoren Zheng</strong>, Zulong Li, Chenyu Sun, Hanqiu Zhang, Hongyi Liu, Zhihui Wei</div>
     <div style="margin-bottom: 0.4em; color: #666; font-style: italic;">IEEE Transactions on Geoscience and Remote Sensing (TGRS), 62, 1-14, 2024</div>
     <div style="margin-top: 0.5em;"><a href="https://ieeexplore.ieee.org/document/10526310" style="margin-right: 1em;">Paper</a> <a href="https://github.com/Puzhre/DMTS-Net">Code</a></div>
   </div>
