@@ -108,8 +108,8 @@ My research interests lie at the intersection of artificial intelligence and sci
   <div style="flex: 1; line-height: 1.5; font-size: 0.9em;">
     <strong style="font-size: 0.95em; display: block; margin-bottom: 0.4em;">Generate reacting flow fields with flow matching neural operators on high-resolution grids</strong>
     <div style="margin-bottom: 0.4em; color: #555;"><strong>Haoren Zheng</strong>, Shibo Gu, Evatt R. Hawkes, Dezhi Zhou, Xingcai Lu</div>
-    <div style="margin-bottom: 0.4em; color: #666; font-style: italic;">Accepted by Proceedings of the Combustion Institute (PCI), 2026</div>
-    <!-- <div style="margin-top: 0.5em;"><a href="paper_link_here" style="margin-right: 1em;">Paper</a> <a href="code_link_here">Code</a></div> -->
+    <div style="margin-bottom: 0.4em; color: #666; font-style: italic;">Proceedings of the Combustion Institute (PCI), 42, 2026</div>
+    <div style="margin-top: 0.5em;"><a href="https://doi.org/10.1016/j.proci.2026.106795">Paper</a></div>
   </div>
 </div>
 
