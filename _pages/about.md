@@ -84,7 +84,7 @@ My research interests lie at the intersection of artificial intelligence and sci
   <div style="flex: 1; line-height: 1.5; font-size: 0.9em;">
     <strong style="font-size: 0.95em; display: block; margin-bottom: 0.4em;">GenCP: Towards Generative Modeling Paradigm of Coupled physics with Application to Fluid-Structure Interaction</strong>
     <div style="margin-bottom: 0.4em; color: #555;">Tianrun Gao*, <strong>Haoren Zheng*</strong>, Wenhao Deng*, Haodong Feng, Tao Zhang, Ruiqi Feng, Qianyi Chen, Tailin Wu</div>
-    <div style="margin-bottom: 0.4em; color: #666; font-style: italic;">Accepted at International Conference on Learning Representations (ICLR), 2026 (poster)</div>
+    <div style="margin-bottom: 0.4em; color: #666; font-style: italic;">International Conference on Learning Representations (ICLR), 2026 (poster)</div>
     <div style="margin-top: 0.5em;"><a href="https://arxiv.org/abs/2601.19541" style="margin-right: 1em;">Paper</a> <a href="https://github.com/AI4Science-WestlakeU/GenCP">Code</a></div>
   </div>
 </div>
@@ -120,7 +120,7 @@ My research interests lie at the intersection of artificial intelligence and sci
   <div style="flex: 1; line-height: 1.5; font-size: 0.9em;">
     <strong style="font-size: 0.95em; display: block; margin-bottom: 0.4em;">RealPDEBench: A Benchmark for Complex Physical Systems with Real-World Data</strong>
     <div style="margin-bottom: 0.4em; color: #555;">Peiyan Hu*, Haodong Feng*, Hongyuan Liu*, Tongtong Yan, Wenhao Deng, Tianrun Gao, Rong Zheng, <strong>Haoren Zheng</strong>, Chenglei Yu, Chuanrui Wang, Kaiwen Li, Zhi-Ming Ma, Dezhi Zhou, Xingcai Lu, Dixia Fan, Tailin Wu</div>
-    <div style="margin-bottom: 0.4em; color: #666; font-style: italic;">Accepted at International Conference on Learning Representations (ICLR), 2026 (oral)</div>
+    <div style="margin-bottom: 0.4em; color: #666; font-style: italic;">International Conference on Learning Representations (ICLR), 2026 (oral)</div>
     <div style="margin-top: 0.5em;">
       <a href="https://arxiv.org/abs/2601.01829v1" style="margin-right: 1em;">Paper</a> 
       <a href="https://github.com/AI4Science-WestlakeU/RealPDEBench" style="margin-right: 1em;">Code</a> 
@@ -136,7 +136,7 @@ My research interests lie at the intersection of artificial intelligence and sci
   <div style="flex: 1; line-height: 1.5; font-size: 0.9em;">
     <strong style="font-size: 0.95em; display: block; margin-bottom: 0.4em;">GGBall: Graph Generative Model on Poincaré Ball</strong>
     <div style="margin-bottom: 0.4em; color: #555;">Tian Bu*, Chuanrui Wang*, Hao Ma, <strong>Haoren Zheng</strong>, Xin Lu, Tailin Wu</div>
-    <div style="margin-bottom: 0.4em; color: #666; font-style: italic;">Accepted at International Conference on Learning Representations (ICLR), 2026 (poster)</div>
+    <div style="margin-bottom: 0.4em; color: #666; font-style: italic;">International Conference on Learning Representations (ICLR), 2026 (poster)</div>
     <div style="margin-top: 0.5em;"><a href="https://arxiv.org/abs/2506.07198" style="margin-right: 1em;">Paper</a> <a href="https://github.com/AI4Science-WestlakeU/GGBall">Code</a></div>
   </div>
 </div>
