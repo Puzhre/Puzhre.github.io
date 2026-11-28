@@ -48,6 +48,35 @@ breaklinks}
 \newcommand{\Code}[1]{\mbox{\textbf{#1}}}
 \newcommand{\CodeCommand}[1]{\mbox{\textbf{\textbackslash{#1}}}}
 
+% Tighter layout so the CV fits on one page.
+\geometry{left=0.62in,right=0.62in,top=0.40in,bottom=0.30in}
+\renewcommand{\UseTitleFont}{\UseHeadingFont\fontsize{20pt}{22pt}\selectfont\bfseries}
+\renewcommand{\BigGap}{\par\vspace{0.6mm}\par}
+\renewcommand{\Gap}{\par\vspace{0.15mm}\par}
+\renewenvironment{Body}
+{%
+\par\vspace{0.25\baselineskip}%
+\begin{list}
+{}
+{\setlength\leftmargin{1.15in}%
+\setlength\rightmargin{0in}%
+\setlength\labelwidth{1.15in}%
+\setlength\labelsep{0in}%
+\setlength\listparindent{0in}%
+\setlength\itemindent{0in}%
+\setlength\parskip{0in}%
+\setlength\topsep{0in}%
+\setlength\parsep{0in}%
+\setlength\itemsep{0.22\baselineskip}%
+\setlength\partopsep{0in}%
+}%
+}
+{\end{list}\par}
+\renewcommand{\Section}[3]
+{\par\pdfbookmark[2]{#2}{#3}%
+\item[\smash{\parbox[t]{1.15in}{\UseSectionFont\raggedright\MakeUppercase{#1}}}]%
+\par}
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %% ACTUAL DOCUMENT.
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
