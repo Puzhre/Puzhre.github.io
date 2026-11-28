@@ -25,7 +25,7 @@ repository               : "Puzhre/Puzhre.github.io"
 author:
   # Biographic information
   avatar           : "profile.jpg"
-  # name             : "Haoren Zheng"
+  name             : "Haoren Zheng"
   pronouns         : # example: "she/her"  
   # bio              : "Short biography for the left-hand sidebar"
   location         : '<a href="https://www.google.com/maps/place/Shanghai,+China" style="display: inline;">Shanghai, China</a>'
